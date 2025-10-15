@@ -1,0 +1,15 @@
+fastapi~=0.118.0
+uvicorn[standard]
+pydantic
+python-dotenv~=1.1.1
+numpy~=2.2.6
+soundfile~=0.13.1
+# STT (later)
+faster-whisper
+# TTS
+piper-tts
+onnxruntime
+# For GPU:
+onnxruntime-gpu
+ollama
+httpx~=0.28.1
